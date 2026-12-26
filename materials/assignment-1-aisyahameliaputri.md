@@ -1,7 +1,7 @@
 # Assignment 1 - Summary of 2 Information System Terms
-- Name: Aisyah Amelia Putri
-- NIM: 12550322781
-- GitHub: aisyhameliaputri
+- Name: Adwa Rafhi Zikri
+- NIM: 12550312510
+- GitHub: adwarafhizikri2312
 
 ## 1. First Term: Data
 - **Definition:** Data is a collection of raw facts that have not been processed yet. It can be numbers, text, images, or sounds, but it has no clear meaning on its own until it is processed.
